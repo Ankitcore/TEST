@@ -7,12 +7,12 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+/node_modules
+/dist
+/dist-ssr
 *.local
-data/
-storage/
+/data/
+/storage/
 .env
 .env.*
 

@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!api/|uploads/|assets/|constructathon/|robots/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
